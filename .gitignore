@@ -1,6 +1,8 @@
 # put files/folders we want to ignore
 
-content_libraries/
+# data is not in git: put it in content_libraries/ (see its README)
+content_libraries/*
+!content_libraries/README.md
 *.csv
 # annotation results are meant to be tracked
 !annotation/results/**/*.csv
