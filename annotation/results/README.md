@@ -1,6 +1,6 @@
 # Annotation results (label-only)
 
-Output of the AI annotation (Claude subagents, `annotation/codebook.md`). These files hold **labels and review ids only**, no review text and no scraped data, so the datasets are not in git. Re-join on `reviewId` with the Google Play review data (`annotation/collect_reviews.py`) or the word-length cut files.
+Output of the AI annotation (Claude subagents, `annotation/codebooks/`: run 1 used `run1_codebook.md`, run 2 `run2_codebook.md`). These files hold **labels and review ids only**, no review text and no scraped data, so the datasets are not in git. Re-join on `reviewId` with the Google Play review data (`annotation/collect_reviews.py`) or the word-length cut files.
 
 | File | Content |
 |---|---|

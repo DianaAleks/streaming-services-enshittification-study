@@ -2,6 +2,8 @@
 
 content_libraries/
 *.csv
+# annotation results are meant to be tracked
+!annotation/results/**/*.csv
 
 # Common Python/Jupyter cruft
 

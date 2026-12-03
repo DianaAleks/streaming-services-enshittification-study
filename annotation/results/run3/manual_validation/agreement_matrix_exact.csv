@@ -1,0 +1,7 @@
+﻿;Annotator A;Annotator B;Annotator C;Annotator D;Annotator E;AI
+Annotator A;;0.64;0.57;0.6;0.37;0.63
+Annotator B;0.64;;0.59;0.56;0.41;0.62
+Annotator C;0.57;0.59;;0.63;0.37;0.63
+Annotator D;0.6;0.56;0.63;;0.42;0.67
+Annotator E;0.37;0.41;0.37;0.42;;0.4
+AI;0.63;0.62;0.63;0.67;0.4;

@@ -1,7 +1,7 @@
 # Word-length cuts: AI annotation results (run 2)
 
 10,000 reviews (Netflix and Prime, 5 minimum-length cuts x 1,000) annotated with Claude (Sonnet subagents) using
-`streaming-services-enshittification-study/annotation/codebook.md`, rules 1-11. Run on 2026-11-03.
+`streaming-services-enshittification-study/annotation/codebooks/run2_codebook.md`, rules 1-11. Run on 2026-11-03.
 
 ## Files
 - `summary_by_cut.csv`: per app and cut, share of reviews with each topic and with a *negative* comment on it, plus `x` share and median word count.

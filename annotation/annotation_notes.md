@@ -5,7 +5,7 @@ Recreation of the Gemini annotation (`automatic_annotation.ipynb`) using Claude,
 ## Pipeline
 1. `collect_reviews.py` scraped US English Google Play reviews (newest first) back to 2022-01-01: 386,200 Netflix and 304,600 Prime reviews.
 2. `create_samples.py` drew 1,000 reviews per service and year (2022, 2023, 2026; seed 42) after dropping empty and duplicate texts. Texts were cut at 500 characters for annotation.
-3. Ten Claude (Sonnet) subagents each annotated 3 chunks of 200 reviews with `codebook.md` (zero-shot: no human-labelled examples exist in the repo). Each chunk was checked for row count, sample ids and valid codes.
+3. Ten Claude (Sonnet) subagents each annotated 3 chunks of 200 reviews with `codebooks/run1_codebook.md` (zero-shot: no human-labelled examples exist in the repo). Each chunk was checked for row count, sample ids and valid codes.
 4. `merge_annotations.py` merged and re-validated all 6,000 labels, applied the recode below, and wrote `*_sample_completed.csv`, `annotation_summary.csv` and `human_validation_set.csv` in `content_libraries/annotation_samples/` (gitignored).
 
 ## Caveats

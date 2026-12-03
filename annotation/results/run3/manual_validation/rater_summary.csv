@@ -1,0 +1,7 @@
+﻿rater;exact_match_with_humans;topic_match_with_humans
+Annotator A;0.545;0.653
+Annotator B;0.55;0.65
+Annotator C;0.54;0.625
+Annotator D;0.552;0.652
+Annotator E;0.392;0.505
+AI;0.59;0.688

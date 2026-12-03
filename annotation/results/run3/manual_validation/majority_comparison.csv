@@ -1,0 +1,6 @@
+﻿;value
+reviews_with_3_of_5_majority;76.0
+ai_identical_to_majority;0.776
+ai_same_topics_as_majority;0.842
+ai_identical_ci_low;0.671
+ai_identical_ci_high;0.855
