@@ -15,7 +15,7 @@ import sys
 # usage: python merge_word_length_results.py <path to word_lenght folder>   (needs results/labels there)
 ROOT = Path(sys.argv[1])
 BASE = ROOT / "results"
-FIRST_RUN = Path(__file__).resolve().parent.parent.parent / "content_libraries" / "annotation_samples"
+FIRST_RUN = Path(__file__).resolve().parents[3] / "content_libraries" / "annotation_samples"
 CODE = re.compile(r"^[cpamuo][+0-]$")
 TOPICS = {"c": "catalogue", "p": "pricing", "a": "app", "m": "title", "u": "unspecified", "o": "other"}
 CUT_NAMES = {"1": "3+ words", "2": "5+ words", "3": "8+ words", "4": "10+ words", "5": "10+ words & 5+ likes"}

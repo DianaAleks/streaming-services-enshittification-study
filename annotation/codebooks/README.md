@@ -4,7 +4,7 @@ One file per version, named after the annotation run that used it.
 
 | File | Used for | Topics | What it is |
 |---|---|---|---|
-| `automatic_annotation.ipynb` (in `annotation/`) | Initial Gemini prompt (first test) | c, p, a, m, u, o | The original prompt with human-labelled examples; ads counted as Pricing. Shown in the report appendix. |
+| `automatic_annotation.ipynb` (in `annotation/scripts/gemini_prototype/`) | Initial Gemini prompt (first test) | c, p, a, m, u, o | The original prompt with human-labelled examples; ads counted as Pricing. Shown in the report appendix. |
 | `run1_codebook.md` | Run 1: 6,000 reviews (1,000 per app and year) | c, p, a, m, u, o, x | Rules 1-7. Claude subagents, zero-shot. |
 | `run2_codebook.md` | Run 2: word-length experiment (8,000 reviews, four cuts) | c, p, a, m, u, o, x | Run 1 plus rules 8-11 (each topic once per review, Cleopatra campaign, cultural objections, what `x` is). |
 | `run3_codebook.pdf` | Run 3: final 10,000 reviews (10+ words) | c, p, a, o | The team's revised codebook, used unchanged. Ads count as Other, Other carries no sentiment, no `m` or `u`. |
