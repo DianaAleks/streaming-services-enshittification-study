@@ -1,0 +1,16 @@
+﻿pair;type;identical;same_topics;sentiment_same;sentiment_n;kappa_a;kappa_p;kappa_c;kappa_o
+diana-dvh;human-human;0.37;0.49;0.9;50;0.385;0.484;0.617;0.202
+diana-kam;human-human;0.64;0.71;0.922;77;0.733;0.756;0.584;0.436
+diana-mark;human-human;0.57;0.67;0.871;85;0.719;0.649;0.505;0.16
+diana-aron;human-human;0.6;0.74;0.849;86;0.813;0.703;0.674;0.433
+dvh-kam;human-human;0.41;0.55;0.885;52;0.514;0.541;0.617;0.272
+dvh-mark;human-human;0.37;0.46;0.963;54;0.387;0.55;0.381;0.083
+dvh-aron;human-human;0.42;0.52;0.963;54;0.363;0.661;0.555;0.064
+kam-mark;human-human;0.59;0.68;0.855;83;0.662;0.44;0.703;0.17
+kam-aron;human-human;0.56;0.66;0.885;78;0.672;0.596;0.624;0.143
+mark-aron;human-human;0.63;0.69;0.955;89;0.614;0.746;0.591;0.26
+ai-diana;ai-human;0.63;0.69;0.94;83;0.776;0.59;0.674;0.349
+ai-dvh;ai-human;0.4;0.53;0.927;55;0.471;0.688;0.503;0.064
+ai-kam;ai-human;0.62;0.7;0.926;81;0.838;0.493;0.674;0.2
+ai-mark;ai-human;0.63;0.75;0.871;93;0.667;0.769;0.736;0.342
+ai-aron;ai-human;0.67;0.77;0.9;90;0.756;0.806;0.709;0.522

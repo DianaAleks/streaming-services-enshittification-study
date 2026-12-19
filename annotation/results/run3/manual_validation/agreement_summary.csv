@@ -1,0 +1,3 @@
+﻿type;identical;same_topics;sentiment_same;kappa_a;kappa_p;kappa_c;kappa_o
+ai-human;0.59;0.688;0.913;0.701;0.669;0.659;0.295
+human-human;0.516;0.617;0.905;0.586;0.613;0.585;0.222
