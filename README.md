@@ -18,8 +18,9 @@ The findings are *patterns consistent with* the concept, not proof of it. See th
 | `notebooks/titles_loader.py` | Loads the 2022, 2023 and 2026 catalogues into one normalised table |
 | `notebooks/notes/comparison_data_issues.md` | **Read before quoting a number.** Every mapping and data caveat of the catalogue comparison |
 | `inflated_prices.py` | CPI adjustment of the subscription prices |
-| `netflix_reviews.ipynb`, `prime_reviews.ipynb` | Google Play review scraping |
-| `data_cleaning_{netflix,prime}_reasoning.ipynb` | Review cleaning: language filter, gibberish removal, year filter, length cut |
+| `datasets_reviews/fetch_reviews.ipynb` | Google Play review scraping |
+| `datasets_reviews/data_cleaning_{netflix,prime}_reasoning.ipynb` | Review cleaning: language filter, gibberish removal, year filter, length cut |
+| `annotations_analysis.ipynb` | Choosing the minimum review length (annotation experiment, run 2) |
 | `annotation/` | Codebooks, scripts and results of the three annotation runs (see below) |
 | `content_libraries/` | Empty slot for the data, which is not in git. Its README says what goes where |
 
@@ -34,7 +35,7 @@ The data is **not in git**. `content_libraries/README.md` lists every file, wher
 | IMDb ratings and votes | [IMDb datasets](https://datasets.imdbws.com) (`Title_ratings.tsv`, `Title_basics.tsv`) |
 | Subscription prices | [cabletv.com](https://www.cabletv.com/news/streaming-service-price-increases) |
 | Inflation | [BLS CPI-U](https://download.bls.gov/pub/time.series/cu/cu.data.0.Current) |
-| Google Play reviews | Scraped with `google-play-scraper` (`netflix_reviews.ipynb`, `prime_reviews.ipynb`), English, US |
+| Google Play reviews | Scraped with `google-play-scraper` (`datasets_reviews/fetch_reviews.ipynb`), English, US |
 
 The raw reviews are not shared. The annotated 10,000-review sample, including review text, is in `annotation/results/run3/annotated/`.
 
@@ -64,10 +65,10 @@ Figure and table numbers are those of the report. Notebook figures are shown inl
 | Report | Produced by |
 |---|---|
 | Table 1 (catalogue sizes) | `coverage` table from `titles_loader.load_titles()`, shown in `comparison_2022_2023_2026.ipynb` |
-| Table 5 (average stars per year) | `ratings_per_year` in `data_cleaning_{netflix,prime}_reasoning.ipynb` |
-| Fig. 1 (review cleaning, counts) | Step-by-step counts in `data_cleaning_{netflix,prime}_reasoning.ipynb`; the flowchart itself is drawn by hand |
+| Table 5 (average stars per year) | `ratings_per_year` in `datasets_reviews/data_cleaning_{netflix,prime}_reasoning.ipynb` |
+| Fig. 1 (review cleaning, counts) | Step-by-step counts in `datasets_reviews/data_cleaning_{netflix,prime}_reasoning.ipynb`; the flowchart itself is drawn by hand |
 | Fig. 2 (annotation flowchart) | Drawn by hand |
-| Fig. 3, 4 (minimum review length) | Numbers in `annotation/results/run2/summaries/run2_summary_by_cut.csv`. The plotting code is not in the repo |
+| Fig. 3, 4 (minimum review length) | `annotations_analysis.ipynb` ("Choosing the length cut"), from the run 2 results in `annotation/results/run2/` |
 | Fig. 5 (agreement matrix) | `annotation/scripts/run3/manual_matrix.py` |
 | Table 3 (Cohen's κ per topic) | `annotation/scripts/run3/manual_agreement.py`, output `agreement_summary.csv` |
 | Fig. 6 (titles added and removed) | `comparison_2022_2023_2026.ipynb`, churn cells |
@@ -79,7 +80,7 @@ Figure and table numbers are those of the report. Notebook figures are shown inl
 
 ## Known gaps
 
-- `notebooks/streaming_analysis/netflix_prime_analysis_2026.ipynb` and the two `data_cleaning_*` notebooks contain **absolute paths from one team member's computer**. Change them before running.
+- `notebooks/streaming_analysis/netflix_prime_analysis_2026.ipynb` and the two `datasets_reviews/data_cleaning_*` notebooks contain **absolute paths from one team member's computer**. Change them before running.
 - How `netflix2022.csv`, `prime2022.csv` and the similar files used by the price notebooks were built from the Kaggle data is not documented.
 - The Movie of the Night API export and the review scrape are not in git, so the 2026 and review results cannot be reproduced without fetching them again. A new scrape or a new API call will not return the same data.
 - Model output is not deterministic. Re-annotating the reviews will give slightly different labels (see the report, section 5.7).
