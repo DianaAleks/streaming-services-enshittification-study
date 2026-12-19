@@ -1,6 +1,6 @@
 """Agreement between five human annotators and the AI on the 100-review validation set (run 3 codebook).
 
-Reads  ../manual/*.xlsx                       (4 annotators x 2 apps with 50 reviews each, plus Aron with all 100)
+Reads  annotation/data/human_annotation/*.xlsx   (4 annotators x 2 apps with 50 reviews each, plus Aron with all 100)
        manual_ai/labels_manual_100.csv         (AI labels, annotated blind, no ads recode)
 Writes manual_validation/*.csv                 (';' separated tables)
        manual_validation/manual_validation_tables.xlsx
@@ -27,9 +27,8 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 REPO = Path(__file__).resolve().parents[3]
 RESULTS = REPO / "annotation" / "results" / "run3"
-# Team data that is not in git (samples to annotate, human annotation sheets). Fetched from here:
-DATA_DIR = REPO.parent / "data-annotation-02-12"
-MANUAL = DATA_DIR / "manual"
+# Human annotation sheets (comment column removed), tracked in this repo
+MANUAL = REPO / "annotation" / "data" / "human_annotation"
 OUT = RESULTS / "manual_validation"
 FIGURES = REPO.parent / "report_material" / "annotation_figures"  # report only, outside the repo
 TOPICS = ["a", "p", "c", "o"]
@@ -80,7 +79,7 @@ def load_humans():
         frame = pd.concat([pd.read_excel(MANUAL / f"{netflix_file}.xlsx", dtype=str),
                            pd.read_excel(MANUAL / f"{prime_file}.xlsx", dtype=str)])
         raters[name] = frame
-    raters["aron"] = pd.read_excel(MANUAL / "Review Annotations - Aron.xlsx", dtype=str)
+    raters["aron"] = pd.read_excel(MANUAL / "human_annotation_aron.xlsx", dtype=str)
     labels = {}
     for name, frame in raters.items():
         cleaned = {}

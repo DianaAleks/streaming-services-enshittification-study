@@ -55,7 +55,7 @@ Reviews were annotated for topic (catalogue, pricing, app functionality, other) 
 1. Install Python 3 and the packages: `pandas`, `numpy`, `matplotlib`, `seaborn`, `scipy`, `openpyxl`, `nltk`, `fast-langdetect`, `google-play-scraper`. The Gemini prototype also needs `python-dotenv` and the Google GenAI SDK. No versions are pinned.
 2. Fetch the data into `content_libraries/` as described in its README. Put the IMDb `.tsv` files and `all_titles_2026.csv` in the repo root, where `titles_loader.py` looks for them.
 3. Run the notebooks from their own folder (`notebooks/...`), since paths are relative.
-4. For the annotation results, the tables in `annotation/results/run3/` are already included and can be inspected without re-running. Re-running the agreement scripts needs the human annotation sheets from `data-annotation-02-12/`, which are not in git.
+4. The annotation results in `annotation/results/run3/` are included. The human agreement analysis (Table 3, Fig. 5, Fig. 11) can be re-run from a clean clone: the human annotation sheets are in `annotation/data/human_annotation/` (comments removed) and the scripts are in `annotation/scripts/run3/` (see its README). Figures are written to a `report_material/` folder next to the repo.
 
 ## Where each figure and table in the report comes from
 
@@ -81,5 +81,5 @@ Figure and table numbers are those of the report. Notebook figures are shown inl
 
 - `notebooks/streaming_analysis/netflix_prime_analysis_2026.ipynb` and the two `data_cleaning_*` notebooks contain **absolute paths from one team member's computer**. Change them before running.
 - How `netflix2022.csv`, `prime2022.csv` and the similar files used by the price notebooks were built from the Kaggle data is not documented.
-- The Movie of the Night API export, the review scrape and the human annotation sheets are not in git, so the 2026 and review results cannot be reproduced without fetching them again. A new scrape or a new API call will not return the same data.
+- The Movie of the Night API export and the review scrape are not in git, so the 2026 and review results cannot be reproduced without fetching them again. A new scrape or a new API call will not return the same data.
 - Model output is not deterministic. Re-annotating the reviews will give slightly different labels (see the report, section 5.7).
