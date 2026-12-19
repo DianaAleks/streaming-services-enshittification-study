@@ -26,7 +26,7 @@ The findings are *patterns consistent with* the concept, not proof of it. See th
 
 ## Data
 
-The data is **not in git**. `content_libraries/README.md` lists every file, where it comes from and which notebook uses it.
+The catalogue, price and raw review data is **not in git** (the annotation inputs and results are, see below). `content_libraries/README.md` lists every file, where it comes from and which notebook uses it.
 
 | Data | Source |
 |---|---|
@@ -56,7 +56,7 @@ Reviews were annotated for topic (catalogue, pricing, app functionality, other) 
 1. Install Python 3 and the packages: `pandas`, `numpy`, `matplotlib`, `seaborn`, `scipy`, `openpyxl`, `nltk`, `fast-langdetect`, `google-play-scraper`. The Gemini prototype also needs `python-dotenv` and the Google GenAI SDK. No versions are pinned.
 2. Fetch the data into `content_libraries/` as described in its README. Put the IMDb `.tsv` files and `all_titles_2026.csv` in the repo root, where `titles_loader.py` looks for them.
 3. Run the notebooks from their own folder (`notebooks/...`), since paths are relative.
-4. The annotation results in `annotation/results/run3/` are included. The human agreement analysis (Table 3, Fig. 5, Fig. 11) can be re-run from a clean clone: the human annotation sheets are in `annotation/data/human_annotation/` (comments removed) and the scripts are in `annotation/scripts/run3/` (see its README). Figures are written to a `report_material/` folder next to the repo.
+4. The annotation analysis can be re-run from a clean clone: the review samples are in `annotation/data/samples_to_annotate/`, the human annotation sheets in `annotation/data/human_annotation/` (comments removed) and the scripts in `annotation/scripts/run3/` (see its README for the run order). This regenerates the annotated reviews, the tables, Table 3, Fig. 5 and Fig. 11. Figures are written to a `report_material/` folder next to the repo.
 
 ## Where each figure and table in the report comes from
 
@@ -77,10 +77,3 @@ Figure and table numbers are those of the report. Notebook figures are shown inl
 | Fig. 9 (prices) | `notebooks/price_analysis/analysis_prices_2022_2023_2026.ipynb`, with `inflated_prices.py` |
 | Fig. 10 (titles rated 7+ per dollar) | `notebooks/price_analysis/analysis_content_vs_price.ipynb` |
 | Fig. 11 (topics and sentiment per app and year) | `annotation/scripts/run3/make_summary_table.py` |
-
-## Known gaps
-
-- `notebooks/streaming_analysis/netflix_prime_analysis_2026.ipynb` and the two `datasets_reviews/data_cleaning_*` notebooks contain **absolute paths from one team member's computer**. Change them before running.
-- How `netflix2022.csv`, `prime2022.csv` and the similar files used by the price notebooks were built from the Kaggle data is not documented.
-- The Movie of the Night API export and the review scrape are not in git, so the 2026 and review results cannot be reproduced without fetching them again. A new scrape or a new API call will not return the same data.
-- Model output is not deterministic. Re-annotating the reviews will give slightly different labels (see the report, section 5.7).

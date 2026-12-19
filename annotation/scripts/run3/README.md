@@ -1,6 +1,6 @@
 # Run 3 scripts (final annotation)
 
-Run order. Each script finds its paths from its own location; the human annotation sheets are in `annotation/data/human_annotation/` (comment column removed), so steps 3, 4 and 5 run from a clean clone. Step 2 (`merge_results.py`) still needs the samples to annotate, which are in `data-annotation-02-12/` next to this repo and not in git; its results are already in `results/run3/annotated/`.
+Run order. Each script finds its paths from its own location. Everything the scripts read is in git: the review samples in `annotation/data/samples_to_annotate/`, the human annotation sheets in `annotation/data/human_annotation/` (comment column removed) and the agent labels in `results/run3/labels/`.
 
 | Step | Script | Does |
 |---|---|---|

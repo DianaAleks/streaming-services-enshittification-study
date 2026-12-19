@@ -1,6 +1,6 @@
 """Merge the AI labels for the 10+ word sample, validate them and summarise.
 
-Reads  <DATA_DIR>/sample_to_automatically_annotate/<app>_sample_to_annotate.csv and results/run3/labels/<app>_<NN>.csv
+Reads  annotation/data/samples_to_annotate/<app>_sample_to_annotate.csv and results/run3/labels/<app>_<NN>.csv
 Writes results/run3/annotated/<app>_run3_annotated.csv   (original columns + annotation)
        tables/summary_by_app.csv, tables/summary_by_app_and_year.csv
        tables/chunk_check.csv                        (label mix per chunk, to spot annotators that drifted)
@@ -14,9 +14,8 @@ import pandas as pd
 
 REPO = Path(__file__).resolve().parents[3]
 RESULTS = REPO / "annotation" / "results" / "run3"
-# Team data that is not in git (samples to annotate, human annotation sheets). Fetched from here:
-DATA_DIR = REPO.parent / "data-annotation-02-12"
-SAMPLES = DATA_DIR / "sample_to_automatically_annotate"
+# The 10+ word review samples that were sent to the annotating agents, tracked in this repo
+SAMPLES = REPO / "annotation" / "data" / "samples_to_annotate"
 VALID_CODE = re.compile(r"^[cpa][+0-]$")
 TOPICS = {"c": "catalogue", "p": "pricing", "a": "app", "o": "other"}
 

@@ -6,6 +6,8 @@ content_libraries/*
 *.csv
 # annotation results are meant to be tracked
 !annotation/results/**/*.csv
+# input samples and human sheets for the run 3 scripts are meant to be tracked
+!annotation/data/**/*.csv
 
 # Common Python/Jupyter cruft
 
