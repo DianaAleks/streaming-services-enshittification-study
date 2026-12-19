@@ -1,4 +1,4 @@
-# Streaming services and enshittification: Netflix and Amazon Prime Video, 2022–2026
+# Paying More for Less? Investigating Enshittification in Streaming Services
 
 Code, annotations and documentation for our *Data in the Wild* project report (IT University of Copenhagen, KSDWWVD1KU, autumn 2026).
 
